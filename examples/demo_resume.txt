@@ -1,0 +1,8 @@
+Demo applicant (fictional)
+B.Tech Computer Science
+Skills: Java, Python, React, Node.js, MongoDB.
+Projects: REST API and MERN task management application.
+Practice: basic arrays and strings, Git, HTTP.
+Target role example requirements: Java, DSA, SQL joins, DBMS fundamentals,
+API design, project explanation and mock interviews.
+Availability: 30 days, 3 hours per day.
